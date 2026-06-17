@@ -4,6 +4,9 @@ defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 
 [params]
+  # Single source of truth for the Discord invite (shared across all languages).
+  # Rendered in content via the {{< discord "link text" >}} shortcode.
+  discord = "https://discord.gg/8prvvKycxj"
   favicon = "/images/favicon.ico"
   site_logo = ""
   background_color_class = "bg-nix-blue"

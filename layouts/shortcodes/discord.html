@@ -1,0 +1,3 @@
+{{- /* Renders a link to the Discord invite defined once in [params].discord.
+       Usage: {{< discord "link text" >}} */ -}}
+<a href="{{ site.Params.discord }}">{{ .Get 0 }}</a>

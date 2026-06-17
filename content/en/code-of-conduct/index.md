@@ -52,7 +52,7 @@ This Code of Conduct also applies when an individual is officially representing 
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community organizers via Discord:
 
-💬 **[Join our Discord](https://discord.gg/mjr4nH6U)** — Contact a moderator directly
+💬 **{{< discord "Join our Discord" >}}** — Contact a moderator directly
 
 All complaints will be reviewed and investigated promptly and fairly. All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
